@@ -1,6 +1,6 @@
 <h2>Приветствие</h2>
 Welcome to the morskoyboy wiki!<br />
-<a href'https://vladvasilev.ru/index.php?view=article&id=2:komanda&catid=2'>Команда</a>(https://vladvasilev.ru/index.php?view=article&id=2:komanda&catid=2)<br />
+<a href'https://vladvasilev.ru/index.php?view=article&id=2:komanda&catid=2'>Команда</a><br />
 Details
  Written by: dotologin<br />
  Category: Uncategorised<br />
