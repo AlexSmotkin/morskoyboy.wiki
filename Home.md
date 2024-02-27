@@ -1,4 +1,4 @@
-<h2>Приветствие</h2>
+<h1>Приветствие</h1>
 Welcome to the morskoyboy wiki!<br />
 <a href'https://vladvasilev.ru/index.php?view=article&id=2:komanda&catid=2'>Команда</a><br />
 Details
