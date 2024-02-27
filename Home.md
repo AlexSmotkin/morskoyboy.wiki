@@ -1,10 +1,9 @@
 <h2>Приветствие</h2>
 Welcome to the morskoyboy wiki!<br />
-Home
-[Команда](https://vladvasilev.ru/index.php?view=article&id=2:komanda&catid=2)<br />
+<a href'https://vladvasilev.ru/index.php?view=article&id=2:komanda&catid=2'>Команда</a>(https://vladvasilev.ru/index.php?view=article&id=2:komanda&catid=2)<br />
 Details
  Written by: dotologin<br />
- Category: [Uncategorised](https://vladvasilev.ru/index.php?view=category&id=2)<br />
+ Category: Uncategorised<br />
  Published: 30 January 2024<br />
  Hits: 18
 
